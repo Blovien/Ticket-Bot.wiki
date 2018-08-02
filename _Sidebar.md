@@ -1,1 +1,0 @@
-Configurate the bot
